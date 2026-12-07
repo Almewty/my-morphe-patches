@@ -1,3 +1,15 @@
+## [1.1.0-dev.2](https://github.com/Almewty/my-morphe-patches/compare/v1.1.0-dev.1...v1.1.0-dev.2) (2026-12-07)
+
+### ✨ New Features
+
+* Unlock Plus and drop Unlimited scans ([#32](https://github.com/Almewty/my-morphe-patches/issues/32)) ([9e2b199](https://github.com/Almewty/my-morphe-patches/commit/9e2b199144ecbbd3654774ff4550c216dcd83995))
+
+## [1.1.0-dev.1](https://github.com/Almewty/my-morphe-patches/compare/v1.0.0...v1.1.0-dev.1) (2026-12-07)
+
+### ✨ New Features
+
+* Unlimited scans (merge scan patches, limit 1000) ([#30](https://github.com/Almewty/my-morphe-patches/issues/30)) ([dbaad4a](https://github.com/Almewty/my-morphe-patches/commit/dbaad4a5cdc7ffe269b0ef84bd45fecf08bb09fa))
+
 ## 1.0.0 (2026-12-07)
 
 ### ✨ New Features
