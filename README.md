@@ -9,6 +9,15 @@ Repository for Almewty's patches, for usage with Morphe.
 
 My patches, based on the work of Morphe & ReVanced
 
+To use them, add this repo url to Morphe Manager: https://github.com/Almewty/my-morphe-patches
+
+## 🩹 Patches list
+
+<!-- PATCHES_START -->
+
+<!-- Do not modify this section by hand. The patch list is generated when release.yml creates a new release. -->
+
+<!-- PATCHES_END -->
 
 ### 🛠️ Building
 
