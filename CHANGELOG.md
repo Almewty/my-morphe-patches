@@ -1,3 +1,9 @@
+## [1.2.0-dev.1](https://github.com/Almewty/my-morphe-patches/compare/v1.1.0...v1.2.0-dev.1) (2026-12-07)
+
+### ✨ New Features
+
+* Disable ads in Jam Bus Sandfall ([#35](https://github.com/Almewty/my-morphe-patches/issues/35)) ([c1f16fd](https://github.com/Almewty/my-morphe-patches/commit/c1f16fd546ae931e6b511d2e7f02852531b14f2d))
+
 ## [1.1.0](https://github.com/Almewty/my-morphe-patches/compare/v1.0.0...v1.1.0) (2026-12-07)
 
 ### ✨ New Features

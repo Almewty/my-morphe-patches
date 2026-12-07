@@ -1,6 +1,16 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.1.0** (`main`) · **1 patch** across **1 app** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.2.0-dev.1** (`dev`) · **2 patches** across **2 apps** · back to [README](README.md)
+
+---
+
+## Jam Bus Sandfall (bus.sand.fall.jam.loop.traffic.flow)
+
+**Supported versions:** `41.0`
+
+| Patch | Details |
+|---|---|
+| **Disable ads** | Never shows ads, and gives "watch an ad" rewards, such as an extra parking slot, at once |
 
 ---
 
