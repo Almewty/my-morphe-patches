@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.0.0** (`main`) · **2 patches** across **1 app** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.1.0-dev.1** (`dev`) · **1 patch** across **1 app** · back to [README](README.md)
 
 ---
 
@@ -10,7 +10,6 @@
 
 | Patch | Details |
 |---|---|
-| **Disable scan counter** | Disables the scan counter increment, preventing the scan count from increasing |
-| **Increase scan limit** | Increases the free scan limit from 30 to 50 scans |
+| **Unlimited scans** | Stops scans from being counted and raises the free scan limit from 30 to 1000 |
 
 ---

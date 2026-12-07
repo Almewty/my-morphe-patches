@@ -1,3 +1,9 @@
+## [1.1.0-dev.1](https://github.com/Almewty/my-morphe-patches/compare/v1.0.0...v1.1.0-dev.1) (2026-12-07)
+
+### ✨ New Features
+
+* Unlimited scans (merge scan patches, limit 1000) ([#30](https://github.com/Almewty/my-morphe-patches/issues/30)) ([dbaad4a](https://github.com/Almewty/my-morphe-patches/commit/dbaad4a5cdc7ffe269b0ef84bd45fecf08bb09fa))
+
 ## 1.0.0 (2026-12-07)
 
 ### ✨ New Features
