@@ -6,9 +6,25 @@ import app.morphe.patcher.Fingerprint
  * The native game asks for every ad through the static Java bridge AdUtils
  * (hidden in the com.facebook.appevents.a package), which hands it to one
  * AdAdapter per ad network (AppLovin MAX, AdMob, Unity, ironSource, ...).
+ * The native game only offers an ad once AdUtils reported it loaded.
  */
 private const val AD_UTILS = "Lcom/facebook/appevents/a/AdUtils;"
-private const val AD_ADAPTER = "Lcom/facebook/appevents/a/adapter/AdAdapter;"
+
+/** AdUtils.preload(String adapterKey): loads an ad of any type. */
+object PreloadFingerprint : Fingerprint(
+    definingClass = AD_UTILS,
+    name = "preload",
+    returnType = "V",
+    parameters = listOf("Ljava/lang/String;"),
+)
+
+/** AdUtils.preload(String adapterKey, String extra): the same, with options. */
+object PreloadWithExtraFingerprint : Fingerprint(
+    definingClass = AD_UTILS,
+    name = "preload",
+    returnType = "V",
+    parameters = listOf("Ljava/lang/String;", "Ljava/lang/String;"),
+)
 
 /** AdUtils.show(String adapterKey): shows an interstitial. */
 object ShowInterstitialFingerprint : Fingerprint(
@@ -34,13 +50,10 @@ object ShowWithAlphaFingerprint : Fingerprint(
     parameters = listOf("Ljava/lang/String;", "F"),
 )
 
-/**
- * AdAdapter.showRewarded(long lifecycleId): shows a rewarded ad. Runs on the
- * main thread, after the native call has returned, for every ad network.
- */
+/** AdUtils.showRewarded(String adapterKey, long lifecycleId). */
 object ShowRewardedFingerprint : Fingerprint(
-    definingClass = AD_ADAPTER,
+    definingClass = AD_UTILS,
     name = "showRewarded",
     returnType = "V",
-    parameters = listOf("J"),
+    parameters = listOf("Ljava/lang/String;", "J"),
 )
