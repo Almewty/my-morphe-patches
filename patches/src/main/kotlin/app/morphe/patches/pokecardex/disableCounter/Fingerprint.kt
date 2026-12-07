@@ -17,8 +17,10 @@ object DisableCounterFingerprint : Fingerprint(
     definingClass = "Lcom/application/pokecardex/managers/ScanPreferences;",
     returnType = "V",
     parameters = listOf(),
+    // Filters must be in bytecode order: the count is incremented before
+    // the "scan_count" key is loaded.
     filters = listOf(
-        string("scan_count"),
         opcode(Opcode.ADD_INT_LIT8),
+        string("scan_count"),
     ),
 )
