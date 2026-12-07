@@ -14,10 +14,13 @@ jobs:
       attestations: write
     runs-on: ubuntu-latest
     steps:
+      # The deploy key may bypass the "protect dev" ruleset, so semantic-release
+      # can push its release commit to main and dev over SSH.
       - name: Checkout
         uses: actions/checkout@v7
         with:
           fetch-depth: 0
+          ssh-key: ${{ secrets.RELEASE_DEPLOY_KEY }}
 
       - name: Setup Java
         uses: actions/setup-java@v6
