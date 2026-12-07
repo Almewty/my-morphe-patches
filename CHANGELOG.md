@@ -1,3 +1,13 @@
+## 1.0.0 (2026-12-07)
+
+### ✨ New Features
+
+* add pokecardex patches ([#1](https://github.com/Almewty/my-morphe-patches/issues/1)) ([8110646](https://github.com/Almewty/my-morphe-patches/commit/81106460d7bb1922ae6befc3bde618d897442053))
+
+### 🚀 Updated App Support
+
+* Support Pokecardex 8.20.2 and update to Morphe patcher 2.8.2 ([#26](https://github.com/Almewty/my-morphe-patches/issues/26)) ([5a01895](https://github.com/Almewty/my-morphe-patches/commit/5a018951e3a4fe7f007d80c161cc1db1d7aceb1f))
+
 ## [1.0.0-dev.2](https://github.com/Almewty/my-morphe-patches/compare/v1.0.0-dev.1...v1.0.0-dev.2) (2026-12-07)
 
 ### 🚀 Updated App Support
