@@ -1,17 +1,18 @@
 package app.morphe.patches.pokecardex.disableCounter
 
 import app.morphe.patcher.extensions.InstructionExtensions.addInstructions
-import app.morphe.patcher.patch.bytecodePatch
+import app.morphe.patcher.patch.patch
+import app.morphe.patches.pokecardex.shared.Constants.COMPATIBILITY_POKECARDEX
 
 @Suppress("unused")
-val disableScanCounterPatch = bytecodePatch(
+val disableScanCounterPatch = patch(
     name = "Disable scan counter",
     description = "Disables the scan counter increment, preventing the scan count from increasing",
 ) {
-    compatibleWith("com.application.pokecardex"("8.7.2"))
+    compatibleWith(COMPATIBILITY_POKECARDEX)
 
     execute {
-        // Find the method that increments the scan counter
+        // Return before the counter is incremented.
         DisableCounterFingerprint.method.addInstructions(
             0,
             """
