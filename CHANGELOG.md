@@ -2,7 +2,7 @@
 
 ### 🐛 Bug Fixes
 
-* Grant Jam Bus ad rewards where ad domains are blocked ([#37](https://github.com/Almewty/my-morphe-patches/issues/37)) ([76e5178](https://github.com/Almewty/my-morphe-patches/commit/76e517881288f2a3507a6c366097641fcdb5d7f9))
+* Grant Jam Bus Sandfall ad rewards where ad domains are blocked ([#37](https://github.com/Almewty/my-morphe-patches/issues/37)) ([76e5178](https://github.com/Almewty/my-morphe-patches/commit/76e517881288f2a3507a6c366097641fcdb5d7f9))
 
 ## [1.2.0-dev.1](https://github.com/Almewty/my-morphe-patches/compare/v1.1.0...v1.2.0-dev.1) (2026-12-07)
 
