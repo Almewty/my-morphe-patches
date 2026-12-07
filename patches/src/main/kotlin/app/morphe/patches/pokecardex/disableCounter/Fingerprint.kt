@@ -24,3 +24,16 @@ object DisableCounterFingerprint : Fingerprint(
         string("scan_count"),
     ),
 )
+
+/**
+ * Matches the CameraScanViewModel method that uses up one scan while
+ * scanning. It increments the saved counter and a separate in-memory counter
+ * for the current scan session, and flags the limit as reached at the free
+ * limit. "scan_limit_reached" is the analytics event it logs then.
+ */
+object ConsumeScanFingerprint : Fingerprint(
+    definingClass = "Lcom/application/pokecardex/ui/camera/viewmodel/CameraScanViewModel;",
+    returnType = "Z",
+    parameters = listOf(),
+    strings = listOf("scan_limit_reached"),
+)
